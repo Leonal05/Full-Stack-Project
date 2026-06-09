@@ -1,10 +1,12 @@
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
+const path = require('path');
 
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, '../frontend')));
 
 mongoose.connect('mongodb+srv://leonal:Leonal123@feedback.0dis3yk.mongodb.net/feedbackdb')
   .then(() => console.log('MongoDB connected'))
