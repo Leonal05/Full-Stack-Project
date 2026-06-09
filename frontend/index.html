@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feedback Collector</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <h1>Feedback Collector</h1>
+  <p id="counter">Total Feedbacks: 0</p>
+
+  <div class="form-box">
+    <input type="text" id="nameInput" placeholder="Your Name" />
+    <textarea id="messageInput" placeholder="Your Feedback" rows="4"></textarea>
+
+    <label>Rating:</label>
+    <div id="starRating">
+      <span data-val="1">★</span>
+      <span data-val="2">★</span>
+      <span data-val="3">★</span>
+      <span data-val="4">★</span>
+      <span data-val="5">★</span>
+    </div>
+    <input type="hidden" id="ratingInput" value="0"/>
+
+    <button onclick="submitFeedback()">Submit</button>
+    <p id="formMsg"></p>
+  </div>
+
+  <h2>All Feedbacks</h2>
+
+  <div class="search-box">
+    <input type="text" id="searchName" placeholder="Search by name..." oninput="filterFeedbacks()"/>
+    <select id="searchRating" onchange="filterFeedbacks()">
+      <option value="0">All Ratings</option>
+      <option value="1">★ 1 Star</option>
+      <option value="2">★★ 2 Stars</option>
+      <option value="3">★★★ 3 Stars</option>
+      <option value="4">★★★★ 4 Stars</option>
+      <option value="5">★★★★★ 5 Stars</option>
+    </select>
+  </div>
+
+  <div id="feedbackList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: #f9f9f9;
+}
+
+h1 { text-align: center; color: #333; }
+h2 { margin-top: 30px; color: #555; }
+
+#counter {
+  text-align: center;
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+.form-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input[type="text"], textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+label { font-weight: bold; display: block; margin-bottom: 6px; }
+
+#starRating { margin-bottom: 12px; }
+#starRating span {
+  font-size: 28px;
+  cursor: pointer;
+  color: #ccc;
+}
+#starRating span.active { color: #f5a623; }
+
+button {
+  background: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover { background: #45a049; }
+
+#formMsg { color: green; margin-top: 8px; }
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.search-box input { margin-bottom: 0; }
+.search-box select { margin-bottom: 0; width: auto; min-width: 130px; }
+
+.card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.card h3 { margin: 0 0 4px; color: #333; }
+.card .stars { color: #f5a623; font-size: 18px; margin-bottom: 4px; }
+.card p { margin: 0 0 6px; color: #666; }
+.card .time { font-size: 12px; color: #999; margin-bottom: 10px; }
+.card button {
+  background: #e74c3c;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+.card button:hover { background: #c0392b; }
